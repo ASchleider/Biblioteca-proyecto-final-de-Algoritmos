@@ -1,0 +1,32 @@
+<mxfile host="app.diagrams.net"><diagram name="Casos de uso" id="cu1"><mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="900" math="0" shadow="0"><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="sys" value="Página web Habitar Constructora" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=14;fillColor=none;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="160" y="0" width="800" height="700" as="geometry"/></mxCell>
+<mxCell id="vis" value="Visitante / Cliente" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1"><mxGeometry x="40" y="290" width="40" height="80" as="geometry"/></mxCell>
+<mxCell id="ase" value="Asesor de ventas" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1"><mxGeometry x="520" y="730" width="40" height="80" as="geometry"/></mxCell>
+<mxCell id="a1" value="Ver proyectos disponibles" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="190" y="30" width="220" height="64" as="geometry"/></mxCell>
+<mxCell id="a2" value="Ver ubicación en el mapa de Bogotá" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="190" y="120" width="220" height="64" as="geometry"/></mxCell>
+<mxCell id="a3" value="Abrir en Google Maps" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="190" y="210" width="220" height="64" as="geometry"/></mxCell>
+<mxCell id="a4" value="Cambiar idioma (ES/EN)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="190" y="380" width="220" height="64" as="geometry"/></mxCell>
+<mxCell id="a5" value="Consultar sala de ventas y contacto" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="190" y="470" width="220" height="64" as="geometry"/></mxCell>
+<mxCell id="a6" value="Escribir al asesor por WhatsApp" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="190" y="570" width="220" height="64" as="geometry"/></mxCell>
+<mxCell id="b1" value="Diseñar apartamento en 3D" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="575" y="200" width="200" height="64" as="geometry"/></mxCell>
+<mxCell id="b2" value="Elegir modelo de 2 o 3 alcobas" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="450" y="60" width="200" height="64" as="geometry"/></mxCell>
+<mxCell id="b3" value="Elegir estilo prediseñado" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="700" y="60" width="200" height="64" as="geometry"/></mxCell>
+<mxCell id="b4" value="Personalizar espacios y acabados" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="450" y="360" width="200" height="64" as="geometry"/></mxCell>
+<mxCell id="b5" value="Girar y acercar el modelo 3D" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="700" y="360" width="200" height="64" as="geometry"/></mxCell>
+<mxCell id="b6" value="Solicitar cotización del diseño" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="575" y="540" width="200" height="64" as="geometry"/></mxCell>
+<mxCell id="r1" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="vis" target="a1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="r2" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="vis" target="a4"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="r3" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="vis" target="a5"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="r4" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="vis" target="a6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="r5" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="vis" target="b1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="r6" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="ase" target="a6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="r7" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="ase" target="b6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="i1" value="«include»" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="a1" target="a2"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="i2" value="«extend»" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="a3" target="a2"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="i3" value="«include»" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="b1" target="b2"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="i4" value="«extend»" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="b3" target="b1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="i5" value="«include»" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="b1" target="b4"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="i6" value="«include»" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="b1" target="b5"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="i7" value="«extend»" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="b6" target="b1"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram></mxfile>
