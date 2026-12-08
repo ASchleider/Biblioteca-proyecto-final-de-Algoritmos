@@ -25,7 +25,7 @@ public class Biblioteca {
             switch (opcion) {
 
                 case 1:
-                    System.out.print("\nIngrese el nombre del libro a modificar: ");
+                    System.out.print("\nIngrese el nombre del libro a registrar: ");
                     String libro = entrada.nextLine();
 
                     libros.add(libro);
